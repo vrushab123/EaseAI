@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EASE-AI | Simplifying the Future</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+    <div id="canvas-container"></div>
+
+    <nav>
+        <div class="nav-logo">EASE-AI</div>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="services.html">Services</a>
+            <a href="workflows.html">Workflows</a>
+            <a href="content.html">Content</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <header
+        style="height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; position: relative; z-index: 10;">
+        <div class="container">
+            <h1
+                style="font-size: 4rem; margin-bottom: 20px; background: linear-gradient(to right, #fff, #aaa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+                Simplifying the Future with AI</h1>
+            <p style="font-size: 1.2rem; color: #ccc; max-width: 600px; margin: 0 auto 40px;">We build intelligent
+                systems that automate your work and elevate your content.</p>
+            <a href="services.html" class="btn btn-primary">Explore Services</a>
+            <a href="contact.html" class="btn btn-outline" style="margin-left: 20px;">Get in Touch</a>
+        </div>
+    </header>
+
+    <!-- Our Clients -->
+    <section class="trusted-by">
+        <div class="container">
+            <p
+                style="color: #666; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem;">
+                OUR CLIENTS</p>
+            <div class="logo-grid">
+                <div class="logo-item"><a href="https://orivontechnologies.com/" target="_blank">Orivon technologies</a>
+                </div>
+                <div class="logo-item"><a href="https://vmgmediadigital.com/" target="_blank">VMG Media Digital</a>
+                </div>
+                <div class="logo-item"><a href="https://appextechnologies.com/" target="_blank">Appex Technologies</a>
+                </div>
+                <div class="logo-item"><a href="https://laavafintech.com/" target="_blank">Laava Fintech</a></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Why EASE-AI?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3 style="color: var(--primary-color); margin-bottom: 15px;">Rapid Deployment</h3>
+                    <p style="color: #ccc;">We launch AI solutions in days, not months. Speed is our currency.</p>
+                </div>
+                <div class="feature-card">
+                    <h3 style="color: var(--secondary-color); margin-bottom: 15px;">Tailored Solutions</h3>
+                    <p style="color: #ccc;">No cookie-cutter bots. We build workflows that fit your specific needs.</p>
+                </div>
+                <div class="feature-card">
+                    <h3 style="color: var(--accent-color); margin-bottom: 15px;">Future Proof</h3>
+                    <p style="color: #ccc;">Built on the latest models (GPT-4, Claude 3) to ensure longevity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">What Clients Say</h2>
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 (Indian) -->
+                <div class="testimonial-card">
+                    <p style="color: #ddd; font-style: italic;">"The AI automation has completely transformed our
+                        workflow. We've seen a 3x increase in efficiency."</p>
+                    <div class="client-info">
+                        <div class="client-avatar"></div>
+                        <div>
+                            <h4 style="margin-bottom: 2px;">Rajesh Patel</h4>
+                            <p style="color: #666; font-size: 0.9rem;">CEO, TechSphere</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 (USA) -->
+                <div class="testimonial-card">
+                    <p style="color: #ddd; font-style: italic;">"Incredible results! We saw a 200% increase in leads
+                        thanks to their automated scraping workflows."</p>
+                    <div class="client-info">
+                        <div class="client-avatar"></div>
+                        <div>
+                            <h4 style="margin-bottom: 2px;">Emily Carter</h4>
+                            <p style="color: #666; font-size: 0.9rem;">Marketing Director, GrowthGenius</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 (Indian) -->
+                <div class="testimonial-card">
+                    <p style="color: #ddd; font-style: italic;">"EASE-AI understands the nuances of our business. Their
+                        custom solutions are top-notch."</p>
+                    <div class="client-info">
+                        <div class="client-avatar"></div>
+                        <div>
+                            <h4 style="margin-bottom: 2px;">Amit Verma</h4>
+                            <p style="color: #666; font-size: 0.9rem;">Founder, InnovateX</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 4 (USA) -->
+                <div class="testimonial-card">
+                    <p style="color: #ddd; font-style: italic;">"The chatbots are indistinguishable from human support.
+                        Our customer satisfaction score is at an all-time high."</p>
+                    <div class="client-info">
+                        <div class="client-avatar"></div>
+                        <div>
+                            <h4 style="margin-bottom: 2px;">David Thompson</h4>
+                            <p style="color: #666; font-size: 0.9rem;">COO, Nexus Solutions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 5 (Indian) -->
+                <div class="testimonial-card">
+                    <p style="color: #ddd; font-style: italic;">"Highly recommended for anyone looking to scale. The
+                        implementation was smooth and the results were immediate."</p>
+                    <div class="client-info">
+                        <div class="client-avatar"></div>
+                        <div>
+                            <h4 style="margin-bottom: 2px;">Priya Sharma</h4>
+                            <p style="color: #666; font-size: 0.9rem;">CTO, FutureTech</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 6 (USA) -->
+                <div class="testimonial-card">
+                    <p style="color: #ddd; font-style: italic;">"Professional, fast, and cutting-edge. They helped us
+                        automate tasks we didn't even know could be automated."</p>
+                    <div class="client-info">
+                        <div class="client-avatar"></div>
+                        <div>
+                            <h4 style="margin-bottom: 2px;">Michael Brown</h4>
+                            <p style="color: #666; font-size: 0.9rem;">VP of Operations, Stellar Corp</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 style="color: var(--primary-color); font-size: 1.5rem;">EASE-AI</h4>
+                    <p style="color: #888;">Simplifying the future with intelligent automation and design.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="workflows.html">Workflows</a>
+                    <a href="content.html">Content</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <a href="#">Twitter</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 EASE-AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
